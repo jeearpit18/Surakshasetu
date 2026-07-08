@@ -49,4 +49,6 @@
 1.  **User Roles:** Diverse user groups (Student, Teacher, Principal, Special Needs) with specific access levels.
 2.  **Web & Mobile Application:** The central hub for user interaction and data management.
 3.  **Server + Database:** The backbone for data handling (Firebase) and AI services.
-4.  **External Services:** Integrations with external APIs (Gemini, Google Maps, Bridgify) for advanced functionality.
+4.  **External Services:** Integrations with external APIs Gemini, Google Maps, Bridgify for advanced functionality.
+
+
